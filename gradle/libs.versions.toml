@@ -20,7 +20,7 @@ micrometer = "1.14.2"
 
 # Testing
 testcontainers = "2.0.3"
-wiremock = "3.13.2"
+wiremock = "3.13.3"
 
 # Utilities
 commons-codec = "1.20.0"
